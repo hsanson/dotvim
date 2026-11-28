@@ -159,6 +159,9 @@ if has_ui2 and type(ui2.enable) == 'function' then
       ---@type string|table<string, 'cmd'|'msg'|'pager'> Default message target
       ---or table mapping |ui-messages| kinds and triggers to a target.
       targets = 'cmd',
+      cmd = {
+        height = 0,
+      },
       dialog = { -- Options related to dialog window.
         height = 0.9999, -- Maximum height.
       },
