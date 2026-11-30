@@ -31,6 +31,11 @@ vim.api.nvim_create_user_command('Packupdate', function(opts)
   end
 end, { nargs = '*' })
 
+vim.api.nvim_create_user_command('Packinstall', function()
+  -- Install packages to the exact revision in lockfile.
+  vim.pack.update(nil, { target = "lockfile", force = true })
+end, { nargs = '*' })
+
 vim.api.nvim_create_user_command('Packclean', function(opts)
   local len = #opts.fargs
   if len > 0 then
