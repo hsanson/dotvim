@@ -48,7 +48,7 @@ require("pack.ale")
 
 -- File management
 require("pack.diffs")
-require("pack.yazi")
+require("pack.elio")
 
 -- Misc tools
 require("pack.img_clip")
