@@ -13,11 +13,11 @@
       "src": "https://github.com/fang2hou/blink-copilot"
     },
     "blink.cmp": {
-      "rev": "3d3631f641e6e9b60066f269f435d23c524ceeb0",
+      "rev": "548789e0c5c799405d78fca3c89b2f855c1e5d10",
       "src": "https://github.com/Saghen/blink.cmp"
     },
     "blink.lib": {
-      "rev": "fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa",
+      "rev": "e53ebc7dbb1794c97788c85c7c6100c0403ff586",
       "src": "https://github.com/Saghen/blink.lib"
     },
     "copilot-lualine": {
@@ -25,7 +25,7 @@
       "src": "https://github.com/AndreM222/copilot-lualine"
     },
     "copilot.lua": {
-      "rev": "59403aefb11f2522217ac3926c9f262a2cf789d8",
+      "rev": "7eb62241188f9145a7e39fe8d1624c8c68c5bcda",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "coverage-lualine": {
@@ -33,11 +33,11 @@
       "src": "https://github.com/hsanson/coverage-lualine"
     },
     "cyberdream.nvim": {
-      "rev": "eafadf5712e447bb813f8f7eab8012d1391fdba2",
+      "rev": "90502e88f77026c9819b2ca1da1489fc91b21c33",
       "src": "https://github.com/scottmckendry/cyberdream.nvim"
     },
     "diffs.nvim": {
-      "rev": "e313128621848cb6a244beb687272c1d542fb580",
+      "rev": "75b26d8d810c2132d9b43169647e962860058db2",
       "src": "https://forge.barrettruth.com/barrettruth/diffs.nvim"
     },
     "evangelion.nvim": {
@@ -81,11 +81,11 @@
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "mdkite.nvim": {
-      "rev": "dded03dc6cce87364b48260b2ffbace575a6add7",
+      "rev": "ea65117cba18469d65d876fcb7c14fc740b748b4",
       "src": "https://github.com/selimacerbas/mdkite.nvim"
     },
     "mini.nvim": {
-      "rev": "1345d191bb3da9c7b0e977f4387c5761f9bff68d",
+      "rev": "f611abdd2ce4fc5851ff971b914848c98054fe46",
       "src": "https://github.com/nvim-mini/mini.nvim",
       "version": ">=0.0.0"
     },
@@ -103,11 +103,11 @@
       "version": ">=0.0.0"
     },
     "neotest-java": {
-      "rev": "30cbbd23e6dca0309500632052bc3fe2ba4c3d6d",
+      "rev": "681523ebe875c7e3cc4826b719fb933ccf0a735d",
       "src": "https://github.com/rcasia/neotest-java"
     },
     "neotest-kotlin": {
-      "rev": "01808ea8ec7cf40952d57faceca00a154d5053a7",
+      "rev": "3ade39934b5126942bf117c36f92caf23e59ccfb",
       "src": "https://github.com/codymikol/neotest-kotlin"
     },
     "neotest-rspec": {
@@ -123,7 +123,7 @@
       "src": "https://github.com/andythigpen/nvim-coverage"
     },
     "nvim-dap": {
-      "rev": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
+      "rev": "844fb68fb8716fb85e68e133668f4f195ac7aa5f",
       "src": "https://github.com/mfussenegger/nvim-dap"
     },
     "nvim-dap-go": {
@@ -131,7 +131,7 @@
       "src": "https://github.com/leoluz/nvim-dap-go"
     },
     "nvim-dap-view": {
-      "rev": "1c3b9cc295303fc173f24d442739a8557e23e987",
+      "rev": "e5a14a9dbbf8ffe53b590adcc097a8e7f3dd4d60",
       "src": "https://github.com/igorlfs/nvim-dap-view"
     },
     "nvim-dap-virtual-text": {
@@ -139,7 +139,7 @@
       "src": "https://github.com/theHamsta/nvim-dap-virtual-text"
     },
     "nvim-lspconfig": {
-      "rev": "76f4cafc49677a34dc8ad8142b773d78ab4a041e",
+      "rev": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-nio": {
@@ -147,7 +147,7 @@
       "src": "https://github.com/nvim-neotest/nvim-nio"
     },
     "nvim-treesitter": {
-      "rev": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
+      "rev": "244098827df59251e359d0486a7b641532544aa2",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
@@ -161,7 +161,7 @@
       "src": "https://github.com/EskelinenAntti/omarchy-theme.nvim"
     },
     "onedark.nvim": {
-      "rev": "df4792accde9db0043121f32628bcf8e645d9aea",
+      "rev": "b011f0eb58f2ffb2d84dc10017e28f3adf6db5a3",
       "src": "https://github.com/navarasu/onedark.nvim"
     },
     "pantran.nvim": {
@@ -185,7 +185,7 @@
       "src": "https://github.com/wsdjeg/rooter.nvim"
     },
     "snacks.nvim": {
-      "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+      "rev": "c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "sops.nvim": {
@@ -197,7 +197,7 @@
       "src": "https://github.com/anirbanchakraborty-dev/swara"
     },
     "tokyonight.nvim": {
-      "rev": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+      "rev": "590951094a8f0b422b17c45788500fd719de86aa",
       "src": "https://github.com/folke/tokyonight.nvim"
     },
     "typst-preview.nvim": {
@@ -206,7 +206,7 @@
       "version": "1.0.0 - 2.0.0"
     },
     "vim-nightfly-guicolors": {
-      "rev": "2c31d07ce05efa92bcb7f893f9c74a846226c898",
+      "rev": "8bcfc076820279514f82b72f7b4afe890904925d",
       "src": "https://github.com/bluz71/vim-nightfly-guicolors"
     },
     "which-key.nvim": {
@@ -214,11 +214,11 @@
       "src": "https://github.com/folke/which-key.nvim"
     },
     "xml2lua": {
-      "rev": "b0d2b0b156b4e66078da2dc4b31d978daa69b3ef",
+      "rev": "d827794ac07c8d4f94f28884ea55caeb778c26f4",
       "src": "https://github.com/manoelcampos/xml2lua"
     },
     "yarepl.nvim": {
-      "rev": "f04d2ded07d26bf6c8355c8793d7d93c8e3af33e",
+      "rev": "cf132dee34a78a032f80dab9d44cf22ca76b8ab2",
       "src": "https://github.com/milanglacier/yarepl.nvim"
     }
   }
