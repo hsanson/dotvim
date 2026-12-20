@@ -160,7 +160,7 @@ if has_ui2 and type(ui2.enable) == 'function' then
       ---or table mapping |ui-messages| kinds and triggers to a target.
       targets = 'cmd',
       cmd = {
-        height = 0,
+        height = 0.9999,
       },
       dialog = { -- Options related to dialog window.
         height = 0.9999, -- Maximum height.
