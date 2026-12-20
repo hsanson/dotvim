@@ -220,6 +220,10 @@
     "yarepl.nvim": {
       "rev": "cf132dee34a78a032f80dab9d44cf22ca76b8ab2",
       "src": "https://github.com/milanglacier/yarepl.nvim"
+    },
+    "yazi.nvim": {
+      "rev": "bced2bd28da24b61c55acb02d93f4f3a3be63d76",
+      "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
 }
