@@ -7,6 +7,7 @@ require("pack.vim_im")
 require("pack.usql")       -- required by pack.yarepl
 require("pack.vim_android")
 require("pack.vim_winmode")
+require("pack.rustaceanvim")
 
 -- UI / pickers (no inter-plugin deps at setup time)
 require("pack.mini")

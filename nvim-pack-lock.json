@@ -184,6 +184,10 @@
       "rev": "e052796c241d244446e670f1216e73d8ab3e121f",
       "src": "https://github.com/wsdjeg/rooter.nvim"
     },
+    "rustaceanvim": {
+      "rev": "535785df9fd31ebbe4cf6756625d030bd5efb81f",
+      "src": "https://github.com/mrcjkb/rustaceanvim"
+    },
     "snacks.nvim": {
       "rev": "c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e",
       "src": "https://github.com/folke/snacks.nvim"

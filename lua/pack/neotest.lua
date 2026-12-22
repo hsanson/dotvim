@@ -11,6 +11,7 @@ vim.pack.add({ 'https://github.com/nvim-neotest/neotest' }, { load = true })
 
 require('neotest').setup({
   adapters = {
+    require('rustaceanvim.neotest'),
     require('neotest-rspec'),
     require('neotest-golang')({
       runner = 'gotestsum',
