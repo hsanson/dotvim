@@ -56,10 +56,6 @@
       "rev": "bb85e4bfc8d89b0e62c8fa53ccdd13d12e2f77b3",
       "src": "https://github.com/rebelot/kanagawa.nvim"
     },
-    "kitehost.nvim": {
-      "rev": "4cb5c94a84cc653e0b32e0c9aed95465a36fc94d",
-      "src": "https://github.com/selimacerbas/kitehost.nvim"
-    },
     "last-color.nvim": {
       "rev": "000e3e50047602f4b9725dd33aff631018592595",
       "src": "https://github.com/raddari/last-color.nvim"
@@ -79,10 +75,6 @@
     "lualine.nvim": {
       "rev": "221ce6b2d999187044529f49da6554a92f740a96",
       "src": "https://github.com/nvim-lualine/lualine.nvim"
-    },
-    "mdkite.nvim": {
-      "rev": "ea65117cba18469d65d876fcb7c14fc740b748b4",
-      "src": "https://github.com/selimacerbas/mdkite.nvim"
     },
     "mini.nvim": {
       "rev": "f611abdd2ce4fc5851ff971b914848c98054fe46",

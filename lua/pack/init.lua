@@ -54,7 +54,6 @@ require("pack.elio")
 -- Misc tools
 require("pack.img_clip")
 require("pack.swara")
-require("pack.mdkite")
 require("pack.pantran")
 require("pack.sops")
 require("pack.typst_preview")

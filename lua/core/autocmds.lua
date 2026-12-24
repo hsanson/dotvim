@@ -34,22 +34,6 @@ autocmd('TextYankPost', {
   end
 })
 
--- Refresh an active MdKite preview when entering another Markdown buffer.
-augroup('MdKiteRefresh', { clear = true })
-autocmd('BufEnter', {
-  group = 'MdKiteRefresh',
-  callback = function()
-    if vim.bo.filetype ~= 'markdown' then
-      return
-    end
-
-    local mdkite = require('mdkite')
-    if mdkite._server_instance or mdkite._is_primary == false then
-      vim.cmd('MdKite')
-    end
-  end,
-})
-
 -- Build help tags whenever a plugin is installed or updated.
 autocmd("PackChanged", {
   callback = function(ev)
